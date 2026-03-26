@@ -1,0 +1,38 @@
+# SelfTrack Privacy Policy
+
+  Last updated: March 2026
+
+  ## What We Collect
+  This app stores the following data locally on your device:
+  - Calendar events you create or import
+  - Income and expense records you enter
+  - KM/mileage log entries
+  - Your home address (used to calculate travel time)
+  - Your business profile settings
+
+  All data is stored on your device and is included in your standard iOS device backup.
+
+  ## How We Use Your Data
+  Your data is used only to power features within this app:
+  - Calendar events are used to generate your daily briefing and travel time estimates
+  - Income and expense data is used to generate financial summaries and tax estimates
+  - Your home address is used to calculate driving distances and travel time
+  - No data is sold, shared, or transmitted to third parties
+
+  ## AI Features (Claude by Anthropic)
+  This app uses the Claude API by Anthropic to parse natural language into calendar events. When you
+  type or speak an event description, that text is sent to Anthropic's servers to be processed.
+  Anthropic's privacy policy applies: https://anthropic.com/privacy
+
+  We do not send your financial data, home address, or personal records to Claude.
+
+  ## Location & Maps
+  This app uses Apple Maps to resolve addresses and calculate driving routes. This app does not request
+  access to your real-time GPS location.
+
+  ## Calendar Access
+  This app requests access to your Apple Calendar to read events, add events you create, and remove
+  events you delete. You can revoke this in Settings → Privacy → Calendars.
+
+  ## Your Rights
+  You can delete all app data at any time by deleting the app from your device.
